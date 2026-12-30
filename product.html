@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">Bag Details — Bharti's Handmade Bags</title>
+<meta name="description" id="page-description" content="Details, pricing and customisation options for a handmade bag from Bharti's Handmade Bags.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/premium.css">
+<link rel="stylesheet" href="css/festive.css">
+</head>
+<body data-page="collections">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+
+<main id="main">
+  <section class="section--tight">
+    <div class="container">
+      <p class="breadcrumb" id="breadcrumb"></p>
+
+      <div id="product-detail-root"></div>
+
+      <div id="not-found" hidden style="text-align:center;padding:4rem 1rem;">
+        <h1 class="display-2">We couldn't find that bag</h1>
+        <p class="lede" style="margin-inline:auto;">It may have been renamed or is no longer listed. Browse the full collection instead.</p>
+        <a class="btn btn-primary" href="collections.html" style="margin-top:1.5rem;">Back to Collections</a>
+      </div>
+
+      <div id="related-section" hidden>
+        <div class="section-head related-heading">
+          <span class="eyebrow">You might also like</span>
+          <h2 class="display-2 stitched">Related Bags</h2>
+        </div>
+        <div class="grid" id="related-grid" style="grid-template-columns:repeat(auto-fill, minmax(240px,1fr));"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<div class="lightbox" id="pd-lightbox">
+  <div class="backdrop" onclick="document.getElementById('pd-lightbox').classList.remove('open')"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" onclick="document.getElementById('pd-lightbox').classList.remove('open')" aria-label="Close">✕</button>
+    <div class="swatch" id="lightbox-swatch"><img id="lightbox-img" src="" alt="" style="width:100%;height:100%;object-fit:cover;"></div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+<script src="js/product.js"></script>
+<script src="js/festive.js"></script>
+</body>
+</html>

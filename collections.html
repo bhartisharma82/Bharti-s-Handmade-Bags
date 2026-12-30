@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collections — Bharti's Handmade Bags</title>
+<meta name="description" content="Browse every handmade bag from Bharti's Handmade Bags — potli bags, totes, backpacks, duffels and more. Filter by category, search, and find your next favourite.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/premium.css">
+<link rel="stylesheet" href="css/festive.css">
+</head>
+<body data-page="collections">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+
+<main id="main">
+  <section class="page-hero container">
+    <span class="eyebrow" style="justify-content:center;">The full catalog</span>
+    <h1 class="display-1 stitched">Collections</h1>
+    <p class="lede">Every bag we've hand-stitched, all in one place. Search, filter by category, or just browse.</p>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="chip-row" id="category-chips">
+          <button type="button" class="chip active" data-cat="all">All</button>
+        </div>
+        <div class="filter-right">
+          <label class="toggle-chip chip" style="cursor:pointer;">
+            <input type="checkbox" id="filter-featured" style="accent-color:var(--primary);"> Featured
+          </label>
+          <label class="toggle-chip chip" style="cursor:pointer;">
+            <input type="checkbox" id="filter-new" style="accent-color:var(--primary);"> New arrivals
+          </label>
+          <label class="toggle-chip chip" style="cursor:pointer;">
+            <input type="checkbox" id="filter-custom" style="accent-color:var(--primary);"> Customisable
+          </label>
+          <select class="select" id="sort-select" aria-label="Sort by">
+            <option value="featured">Sort: Featured</option>
+            <option value="newest">Sort: Newest</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cluster" style="justify-content:space-between;align-items:center;">
+        <p class="result-count" id="result-count"></p>
+        <div class="search-box" style="max-width:260px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7.2"/><path d="M21 21l-4.3-4.3"/></svg>
+          <label class="visually-hidden" for="collections-search">Search bags</label>
+          <input id="collections-search" type="search" placeholder="Search bags…" autocomplete="off" style="width:220px;">
+        </div>
+      </div>
+
+      <div class="grid" id="product-grid" style="grid-template-columns:repeat(auto-fill, minmax(250px,1fr));"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <p>No bags match those filters yet. Try clearing a filter or searching something else.</p>
+        <button type="button" class="btn btn-ghost btn-sm" id="clear-filters" style="margin-top:1rem;">Clear all filters</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+<script src="js/collections.js"></script>
+<script src="js/festive.js"></script>
+</body>
+</html>

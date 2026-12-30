@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Bharti's Handmade Bags</title>
+<meta name="description" content="Get in touch with Bharti's Handmade Bags via WhatsApp, email or Instagram.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/premium.css">
+<link rel="stylesheet" href="css/festive.css">
+</head>
+<body data-page="contact">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+
+<main id="main">
+  <section class="page-hero container">
+    <span class="eyebrow" style="justify-content:center;">Let's talk</span>
+    <h1 class="display-1 stitched">Contact</h1>
+    <p class="lede">Questions about a design, a custom order, or just want to say hello — reach out any way that's easiest.</p>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-card">
+            <span class="icon-btn" style="color:#3E8E63;flex:none;" id="contact-wa-icon"></span>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>Fastest way to reach us for orders and questions.</p>
+              <a class="btn btn-whatsapp btn-sm" id="contact-wa-btn" target="_blank" rel="noopener" style="margin-top:.6rem;">Chat now</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <span class="icon-btn" style="flex:none;" id="contact-phone-icon"></span>
+            <div>
+              <h4>WhatsApp username</h4>
+              <p id="contact-phone-text"></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <span class="icon-btn" style="flex:none;" id="contact-email-icon"></span>
+            <div>
+              <h4>Email</h4>
+              <p id="contact-email-text"></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <span class="icon-btn" style="flex:none;" id="contact-insta-icon"></span>
+            <div>
+              <h4>Instagram</h4>
+              <p id="contact-insta-text"></p>
+            </div>
+          </div>
+
+          <div class="contact-card" style="flex-direction:column;">
+            <h4 style="margin-bottom:.6rem;">Response hours</h4>
+            <div style="width:100%;">
+              <div class="hours-row"><span>Monday – Saturday</span><span>10:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span>Sunday</span><span>Limited replies</span></div>
+            </div>
+            <p class="form-note">Messages outside these hours are read the next working day.</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="c-name">Name *</label>
+                <input id="c-name" name="name" type="text" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="c-contact">Email or phone *</label>
+                <input id="c-contact" name="contact" type="text" required>
+              </div>
+              <div class="field full">
+                <label for="c-subject">Subject</label>
+                <input id="c-subject" name="subject" type="text" placeholder="e.g. Question about a bag, order status, collaboration…">
+              </div>
+              <div class="field full">
+                <label for="c-message">Message *</label>
+                <textarea id="c-message" name="message" required placeholder="How can we help?"></textarea>
+              </div>
+            </div>
+            <div class="cluster" style="gap:.8rem;margin-top:1.4rem;">
+              <button type="submit" class="btn btn-whatsapp" data-via="whatsapp">Send via WhatsApp</button>
+              <button type="submit" class="btn btn-ghost" data-via="email">Send via Email</button>
+            </div>
+            <div class="form-success" id="contact-success">Opening your message now — thank you for reaching out!</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/festive.js"></script>
+</body>
+</html>

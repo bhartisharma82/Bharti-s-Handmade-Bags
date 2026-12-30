@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Bharti's Handmade Bags</title>
+<meta name="description" content="A visual gallery of handmade bags from Bharti's Handmade Bags — browse the craft up close.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/premium.css">
+<link rel="stylesheet" href="css/festive.css">
+</head>
+<body data-page="gallery">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+
+<main id="main">
+  <section class="page-hero container">
+    <span class="eyebrow" style="justify-content:center;">Up close</span>
+    <h1 class="display-1 stitched">Gallery</h1>
+    <p class="lede">A closer look at the fabric, beadwork and detail behind every bag.</p>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="chip-row reveal" id="gallery-chips" style="margin-bottom:2rem;justify-content:center;">
+        <button type="button" class="chip active" data-cat="all">All</button>
+      </div>
+      <div class="masonry reveal" id="masonry-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<div class="lightbox" id="gallery-lightbox">
+  <div class="backdrop" onclick="document.getElementById('gallery-lightbox').classList.remove('open')"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" onclick="document.getElementById('gallery-lightbox').classList.remove('open')" aria-label="Close">✕</button>
+    <div class="swatch" id="gallery-lightbox-swatch"><img id="gallery-lightbox-img" src="" alt="" style="width:100%;height:100%;object-fit:cover;"></div>
+    <p class="lightbox-caption" id="gallery-lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/festive.js"></script>
+</body>
+</html>
