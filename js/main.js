@@ -78,7 +78,7 @@
     <div class="announce">Handmade in small batches &middot; Order on WhatsApp</div>
     <div class="container nav">
       <a href="index.html" class="brand" aria-label="${window.BRAND.name} — home">
-        <img src="assets/images/brand/wordmark.png" alt="Bharti की हस्तकला" width="713" height="390">
+        <img src="assets/images/brand/logo.webp" alt="Bharti की हस्तकला — The Handmade Bag Studio" width="1536" height="1024">
       </a>
       <nav class="nav-links" aria-label="Primary">${links}</nav>
       <div class="nav-actions">
@@ -128,7 +128,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img class="footer-logo" src="assets/images/brand/logo.jpg" alt="Bharti की हस्तकला — The Handmade Bag Studio" width="1200" height="800">
+          <img class="footer-logo" src="assets/images/brand/logo.webp" alt="Bharti की हस्तकला — The Handmade Bag Studio" width="1536" height="1024">
           <p class="footer-tagline">${window.BRAND.tagline}</p>
           <div class="footer-social">
             <a href="${window.BRAND.instagramUrl}" target="_blank" rel="noopener" aria-label="Instagram">${ICONS.instagram}</a>
