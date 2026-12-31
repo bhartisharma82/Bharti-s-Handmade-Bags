@@ -8,7 +8,7 @@
    ========================================================================= */
 
 const BRAND = {
-  name: "Bharti's Handmade Bags",
+  name: "Bharti की हस्तकला",
   tagline: "Handcrafted with love, stitched with story.",
   whatsappUsername: "bharti_sharma317", // without the @
   instagramHandle: "@bhartisharmaaa_",

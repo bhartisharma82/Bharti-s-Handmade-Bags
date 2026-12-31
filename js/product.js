@@ -14,7 +14,7 @@ window.initPage = function () {
     return;
   }
 
-  document.title = `${product.name} — Bharti's Handmade Bags`;
+  document.title = `${product.name} — Bharti की हस्तकला`;
   document.getElementById("page-description").setAttribute("content", product.description);
 
   breadcrumb.innerHTML = `<a href="index.html">Home</a> / <a href="collections.html">Collections</a> / <a href="collections.html?cat=${product.category}">${window.categoryLabel(product.category)}</a> / ${product.name}`;
